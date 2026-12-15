@@ -45,6 +45,7 @@ annotate = function(df, seqnames, start, end) {
       .data$gr.end,
       .data$gene
     ) |>
+    dplyr::distinct() |>
     dplyr::rename(
       !!seqnames := .data$gr.seqnames,
       !!start := .data$gr.start,
